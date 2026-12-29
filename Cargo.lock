@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "PDF-river"
+name = "pdf-river"
 version = "0.1.0"
